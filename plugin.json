@@ -1,0 +1,12 @@
+{
+  "name": "x-post-studio",
+  "displayName": "X 发帖工作室（审计 + 盲审门禁）",
+  "version": "1.1.0",
+  "logo": "assets/logo.svg",
+  "description": "面向 X（Twitter）中文 AI/Crypto 蓝标池的单条发帖生产线（SOP 1.1）：账号状态门禁、AI 热点雷达 + 中小号 ≥5x/10x Outlier 筛选器、6 大非技术 AI 板块单变量选题、[Show more] 折叠钩子、audit_x_post.py 量化审计（诱饵/外链/负面/DPP/四维深层去AI味与防二次AI味）、x-post-editor 两道毒舌盲审门禁，以及 eaar_review.py 自身赢家配方复盘闭环。",
+  "suggestedPrompts": [
+    "看下今天 AI 圈有什么能写的，按发帖工作室流程出一条过盲审的帖子",
+    "用 x-post-editor 盲审我这条草稿，告诉我读者会在哪一行划走、为什么不点赞",
+    "按 AI 偏门生意板块写一条猎奇帖，跑完审计脚本和两道门禁再给我"
+  ]
+}
